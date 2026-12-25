@@ -140,6 +140,17 @@
       "color": "#ffffff",
       "categoryId": "id_my2d8p5y59w8r",
       "desc": "游戏下载"
+    },
+    {
+      "id": "id_my2dv6r9ghypj",
+      "sort": 7,
+      "name": "ITELLYOU",
+      "url": "https://next.itellyou.cn/",
+      "icon": "",
+      "iconUrl": "",
+      "color": "#ffffff",
+      "categoryId": "c5",
+      "desc": "windows系统下载"
     }
   ]
 }
