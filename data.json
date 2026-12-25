@@ -140,6 +140,17 @@
       "color": "#ffffff",
       "categoryId": "id_my2d8p5y59w8r",
       "desc": ""
+    },
+    {
+      "id": "id_my2dghvat057o",
+      "sort": 7,
+      "name": "在线转换工具",
+      "url": "https://123apps.com/cn/",
+      "icon": "",
+      "iconUrl": "",
+      "color": "#ffffff",
+      "categoryId": "c4",
+      "desc": "视频、音频、PDF 和文件转换在线工具"
     }
   ]
 }
